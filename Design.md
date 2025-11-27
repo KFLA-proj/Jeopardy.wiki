@@ -54,3 +54,9 @@
 * **Definition:** High-level modules should depend on abstractions, not concrete implementations.
 * **Usage:** Game depends on the Reader interface, not CSVReader or JSONReader directly. Game also depends on ActionTaken interface rather than specific action classes.
 * **Benefit:** Increases flexibility and testability. For example, mock objects can be injected during testing.
+
+**Class Diagram**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c83e8af1-48a3-4770-8ca0-f59f488b4517" width="850"/>
+</p>
